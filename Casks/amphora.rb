@@ -1,6 +1,6 @@
 cask "amphora" do
-  version "0.1.64"
-  sha256 "ae16350e7b25a132e3c5971fa31ab1e6b1db1ee16650f2aaf8a629a5071e4188"
+  version "0.1.65"
+  sha256 "e342edfeaa58e3681b0f549f1fd3c49a9c428bee213c4b3c8c1f7b793ec6dd31"
 
   url "https://amphoraformac.com/indir/Amphora-#{version}.dmg"
   name "Amphora"
